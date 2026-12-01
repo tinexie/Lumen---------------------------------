@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Lumen</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">
+                Lumen.
+            </a>
+            <nav class="navigation">
+                <a href="#about">О нас</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#feedback">Обратная связь</a>
+            </nav>
+            <button class="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>LUMEN<br>
+                        SHAPE</h1>
+                    <a href="#feedback" class="button">связаться</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero.png" alt="Декоративный светильник">
+                </div>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <div class="container">
+                <h2>О нас</h2>
+                <div class="about-content">
+                    <img src="images/about.png" alt="Декоративные светильники">
+                    <p> Мы создаём современные светильники, объединяя стильный дизайн, качество и   надёжность.<br> 
+                        Наша продукция помогает сделать пространство уютным, функциональным и комфортным для жизни.</p>
+                </div>
+                <div class="statistics">
+                    <div class="stat">
+                        <span>10 лет</span>
+                        <p>на рынке освещения</p>
+                    </div>
+                    <div class="stat">
+                        <span>24</span>
+                        <p>месяца гарантии</p>
+                    </div>
+                    <div class="stat">
+                        <span>100+</span>
+                        <p>уникальных моделей</p>
+                    </div>
+                    <div class="stat">
+                        <span>98%</span>
+                        <p>довольных покупателей</p>
+                    </div>
+                    <div class="stat">
+                        <span>5000+</span>
+                        <p>проданных ламп</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="catalog" id="catalog">
+            <div class="container">
+                <h2>Каталог</h2>
+                <div class="products">
+                    <article class="product">
+                        <img src="images/product-1.png" alt="Where Shadows Learn to Dance">
+                        <h3>Where Shadows<br>Learn to Dance</h3>
+                        <p class="price">2000₽</p>
+                        <button class="button">связаться</button>
+                    </article>
+                    <article class="product">
+                        <img src="images/product-2.png" alt="The Long Echo of Evening">
+                        <h3>The Long Echo of<br>Evening</h3>
+                        <p class="price">2000₽</p>
+                        <button class="button">связаться</button>
+                    </article>
+                    <article class="product">
+                        <img src="images/product-3.png" alt="Still">
+                        <h3>Still</h3>
+                        <p class="price">2000₽</p>
+                        <button class="button">связаться</button>
+                    </article>
+                    <article class="product">
+                        <img src="images/product-4.png" alt="Dusk">
+                        <h3>Dusk</h3>
+                        <p class="price">2000₽</p>
+                        <button class="button">связаться</button>
+                    </article>
+                </div>
+                <div class="slider-buttons">
+                    <button class="slider-button">&lt;</button>
+                    <button class="slider-button">&gt;</button>
+                </div>
+            </div>
+        </section>
+        <section class="feedback" id="feedback">
+            <div class="container">
+                <div class="feedback-title">
+                    <h2>ОСТАЛИСЬ<br>
+                        ВОПРОСЫ?</h2>
+                    <img src="images/feedback.png" alt="Коллекция декоративных светильников">
+                </div>
+               <form class="feedback-form">
+    <div class="input-wrapper">
+        <input type="text" name="name" placeholder="имя" required>
+        <img class="input-icon" src="images/user.svg" alt="">
+    </div>
+
+    <div class="input-wrapper">
+        <input type="tel" name="phone" placeholder="номер"
+            pattern="(\+7|8)[ ]?\(?[0-9]{3}\)?[ ]?[0-9]{3}[- ]?[0-9]{2}[- ]?[0-9]{2}"
+            title="Введите номер в формате +7 (999) 123-45-67"
+            inputmode="tel" required>
+        <img class="input-icon" src="images/phone.svg" alt="">
+    </div>
+
+    <div class="input-wrapper">
+        <input type="email" name="email" placeholder="email" required>
+        <img class="input-icon" src="images/mail.svg" alt="">
+    </div>
+
+    <div class="input-wrapper textarea-wrapper">
+        <textarea name="message" placeholder="напишите ваш вопрос" required></textarea>
+        <img class="input-icon textarea-icon" src="images/pencil.svg" alt="">
+    </div>
+
+    <button type="submit" class="button">отправить</button>
+</form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="#" class="logo">Lumen.</a>
+                    <p> Создаём уют с помощью света.<br>
+                        Декоративные светильники<br>
+                        ручной работы и премиальные<br>
+                        коллекции для тех, кто ценит<br>
+                        детали.</p>
+                </div>
+                <div class="footer-contacts">
+                    <p>+7 (999) 123-45-67</p>
+                    <p>hello@yoursite.ru</p>
+                    <p> Бесплатная доставка<br>
+                        по РФ от 5 000₽</p>
+                    <p> Обработка заказов: 24/7</p>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">@Lumen.2026</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
